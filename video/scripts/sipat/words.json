@@ -1,0 +1,950 @@
+{
+"phrases": [
+{
+"s": 0.0,
+"e": 4.82,
+"text": "A equipe Grasiele Massoterapia convida você para participar da SIPAT."
+},
+{
+"s": 4.82,
+"e": 8.42,
+"text": "A Semana Interna de Prevenção de Acidentes na Shain Trade."
+},
+{
+"s": 8.42,
+"e": 12.79,
+"text": "Todo ano, a Shain Trade para por alguns dias para cuidar do que sustenta a operação:"
+},
+{
+"s": 12.79,
+"e": 13.47,
+"text": "você."
+},
+{
+"s": 13.47,
+"e": 16.55,
+"text": "De 24 a 27 de novembro, acontece a SIPAT,"
+},
+{
+"s": 16.55,
+"e": 20.03,
+"text": "a Semana Interna de Prevenção de Acidentes do Trabalho."
+},
+{
+"s": 20.03,
+"e": 23.36,
+"text": "São quatro dias, duas massoterapeutas por dia"
+},
+{
+"s": 23.36,
+"e": 25.26,
+"text": "e sessões de 20 minutos"
+},
+{
+"s": 25.26,
+"e": 27.02,
+"text": "para você desacelerar,"
+},
+{
+"s": 27.02,
+"e": 28.02,
+"text": "respirar"
+},
+{
+"s": 28.02,
+"e": 29.82,
+"text": "e voltar melhor ao trabalho."
+},
+{
+"s": 29.82,
+"e": 30.88,
+"text": "No cardápio:"
+},
+{
+"s": 30.88,
+"e": 33.84,
+"text": "massagem relaxante, ventosaterapia, bambuterapia,"
+},
+{
+"s": 33.84,
+"e": 36.11,
+"text": "massagem nos pés e eletroterapia."
+},
+{
+"s": 36.11,
+"e": 38.03,
+"text": "Não é palestra distante, não é slide."
+},
+{
+"s": 38.03,
+"e": 39.51,
+"text": "É mão no ombro."
+},
+{
+"s": 39.51,
+"e": 42.18,
+"text": "É alívio real no meio de um dia pesado."
+},
+{
+"s": 42.18,
+"e": 45.2,
+"text": "Procure a equipe de TST e garanta o seu horário."
+},
+{
+"s": 45.2,
+"e": 49.4,
+"text": "SIPAT 2026, de 24 a 27 de novembro, na Shain Trade."
+},
+{
+"s": 49.4,
+"e": 51.46,
+"text": "Sua segurança começa por você"
+},
+{
+"s": 51.46,
+"e": 53.0,
+"text": "e a sua saúde também."
+},
+{
+"s": 53.0,
+"e": 54.43,
+"text": "Participe!"
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.02,
+"e": 0.12,
+"ph": 0
+},
+{
+"w": "equipe",
+"s": 0.12,
+"e": 0.68,
+"ph": null
+},
+{
+"w": "Grasiele",
+"s": 0.68,
+"e": 1.08,
+"ph": null
+},
+{
+"w": "Massoterapia",
+"s": 1.08,
+"e": 1.84,
+"ph": null
+},
+{
+"w": "convida",
+"s": 1.84,
+"e": 2.32,
+"ph": null
+},
+{
+"w": "você",
+"s": 2.32,
+"e": 2.72,
+"ph": null
+},
+{
+"w": "para",
+"s": 2.72,
+"e": 3.12,
+"ph": null
+},
+{
+"w": "participar",
+"s": 3.12,
+"e": 3.89,
+"ph": null
+},
+{
+"w": "da",
+"s": 3.89,
+"e": 4.35,
+"ph": null
+},
+{
+"w": "SIPAT.",
+"s": 4.35,
+"e": 4.82,
+"ph": null
+},
+{
+"w": "A",
+"s": 5.01,
+"e": 5.2,
+"ph": null
+},
+{
+"w": "Semana",
+"s": 5.2,
+"e": 5.46,
+"ph": null
+},
+{
+"w": "Interna",
+"s": 5.46,
+"e": 5.83,
+"ph": null
+},
+{
+"w": "de",
+"s": 5.83,
+"e": 5.99,
+"ph": null
+},
+{
+"w": "Prevenção",
+"s": 5.99,
+"e": 6.57,
+"ph": null
+},
+{
+"w": "de",
+"s": 6.57,
+"e": 6.7,
+"ph": null
+},
+{
+"w": "Acidentes",
+"s": 6.7,
+"e": 7.37,
+"ph": null
+},
+{
+"w": "na",
+"s": 7.37,
+"e": 7.51,
+"ph": null
+},
+{
+"w": "Shain",
+"s": 7.51,
+"e": 7.74,
+"ph": null
+},
+{
+"w": "Trade.",
+"s": 7.74,
+"e": 8.42,
+"ph": null
+},
+{
+"w": "Todo",
+"s": 8.68,
+"e": 8.87,
+"ph": null
+},
+{
+"w": "ano,",
+"s": 8.87,
+"e": 9.03,
+"ph": null
+},
+{
+"w": "a",
+"s": 9.03,
+"e": 9.11,
+"ph": null
+},
+{
+"w": "Shain",
+"s": 9.11,
+"e": 9.43,
+"ph": null
+},
+{
+"w": "Trade",
+"s": 9.43,
+"e": 9.73,
+"ph": null
+},
+{
+"w": "para",
+"s": 9.73,
+"e": 9.94,
+"ph": null
+},
+{
+"w": "por",
+"s": 9.94,
+"e": 10.2,
+"ph": null
+},
+{
+"w": "alguns",
+"s": 10.2,
+"e": 10.54,
+"ph": null
+},
+{
+"w": "dias",
+"s": 10.54,
+"e": 10.73,
+"ph": null
+},
+{
+"w": "para",
+"s": 10.73,
+"e": 10.92,
+"ph": null
+},
+{
+"w": "cuidar",
+"s": 10.92,
+"e": 11.36,
+"ph": null
+},
+{
+"w": "do",
+"s": 11.36,
+"e": 11.48,
+"ph": null
+},
+{
+"w": "que",
+"s": 11.48,
+"e": 11.72,
+"ph": null
+},
+{
+"w": "sustenta",
+"s": 11.72,
+"e": 12.13,
+"ph": null
+},
+{
+"w": "a",
+"s": 12.13,
+"e": 12.29,
+"ph": null
+},
+{
+"w": "operação:",
+"s": 12.29,
+"e": 12.79,
+"ph": null
+},
+{
+"w": "você.",
+"s": 12.8,
+"e": 13.47,
+"ph": null
+},
+{
+"w": "De",
+"s": 13.48,
+"e": 13.72,
+"ph": null
+},
+{
+"w": "24",
+"s": 13.72,
+"e": 14.36,
+"ph": null
+},
+{
+"w": "a",
+"s": 14.36,
+"e": 14.45,
+"ph": null
+},
+{
+"w": "27",
+"s": 14.45,
+"e": 15.0,
+"ph": null
+},
+{
+"w": "de",
+"s": 15.0,
+"e": 15.17,
+"ph": null
+},
+{
+"w": "novembro,",
+"s": 15.17,
+"e": 15.62,
+"ph": null
+},
+{
+"w": "acontece",
+"s": 15.62,
+"e": 16.12,
+"ph": null
+},
+{
+"w": "a",
+"s": 16.12,
+"e": 16.21,
+"ph": null
+},
+{
+"w": "SIPAT,",
+"s": 16.21,
+"e": 16.55,
+"ph": null
+},
+{
+"w": "a",
+"s": 16.59,
+"e": 16.73,
+"ph": null
+},
+{
+"w": "Semana",
+"s": 16.73,
+"e": 17.12,
+"ph": null
+},
+{
+"w": "Interna",
+"s": 17.12,
+"e": 17.53,
+"ph": null
+},
+{
+"w": "de",
+"s": 17.53,
+"e": 17.67,
+"ph": null
+},
+{
+"w": "Prevenção",
+"s": 17.67,
+"e": 18.3,
+"ph": null
+},
+{
+"w": "de",
+"s": 18.3,
+"e": 18.44,
+"ph": null
+},
+{
+"w": "Acidentes",
+"s": 18.44,
+"e": 19.03,
+"ph": null
+},
+{
+"w": "do",
+"s": 19.03,
+"e": 19.23,
+"ph": null
+},
+{
+"w": "Trabalho.",
+"s": 19.23,
+"e": 20.03,
+"ph": null
+},
+{
+"w": "São",
+"s": 20.31,
+"e": 20.63,
+"ph": null
+},
+{
+"w": "quatro",
+"s": 20.63,
+"e": 21.05,
+"ph": null
+},
+{
+"w": "dias,",
+"s": 21.05,
+"e": 21.29,
+"ph": null
+},
+{
+"w": "duas",
+"s": 21.29,
+"e": 21.73,
+"ph": null
+},
+{
+"w": "massoterapeutas",
+"s": 21.73,
+"e": 22.8,
+"ph": null
+},
+{
+"w": "por",
+"s": 22.8,
+"e": 23.04,
+"ph": null
+},
+{
+"w": "dia",
+"s": 23.04,
+"e": 23.36,
+"ph": null
+},
+{
+"w": "e",
+"s": 23.51,
+"e": 23.7,
+"ph": null
+},
+{
+"w": "sessões",
+"s": 23.7,
+"e": 24.09,
+"ph": null
+},
+{
+"w": "de",
+"s": 24.09,
+"e": 24.31,
+"ph": null
+},
+{
+"w": "20",
+"s": 24.31,
+"e": 24.66,
+"ph": null
+},
+{
+"w": "minutos",
+"s": 24.66,
+"e": 25.26,
+"ph": null
+},
+{
+"w": "para",
+"s": 25.42,
+"e": 25.8,
+"ph": null
+},
+{
+"w": "você",
+"s": 25.8,
+"e": 26.14,
+"ph": null
+},
+{
+"w": "desacelerar,",
+"s": 26.14,
+"e": 27.02,
+"ph": null
+},
+{
+"w": "respirar",
+"s": 27.21,
+"e": 28.02,
+"ph": null
+},
+{
+"w": "e",
+"s": 28.17,
+"e": 28.27,
+"ph": null
+},
+{
+"w": "voltar",
+"s": 28.27,
+"e": 28.62,
+"ph": null
+},
+{
+"w": "melhor",
+"s": 28.62,
+"e": 28.9,
+"ph": null
+},
+{
+"w": "ao",
+"s": 28.9,
+"e": 29.03,
+"ph": null
+},
+{
+"w": "trabalho.",
+"s": 29.03,
+"e": 29.82,
+"ph": null
+},
+{
+"w": "No",
+"s": 30.07,
+"e": 30.26,
+"ph": null
+},
+{
+"w": "cardápio:",
+"s": 30.26,
+"e": 30.88,
+"ph": null
+},
+{
+"w": "massagem",
+"s": 31.01,
+"e": 31.5,
+"ph": null
+},
+{
+"w": "relaxante,",
+"s": 31.5,
+"e": 31.98,
+"ph": null
+},
+{
+"w": "ventosaterapia,",
+"s": 31.98,
+"e": 33.07,
+"ph": null
+},
+{
+"w": "bambuterapia,",
+"s": 33.07,
+"e": 33.84,
+"ph": null
+},
+{
+"w": "massagem",
+"s": 33.93,
+"e": 34.45,
+"ph": null
+},
+{
+"w": "nos",
+"s": 34.45,
+"e": 34.65,
+"ph": null
+},
+{
+"w": "pés",
+"s": 34.65,
+"e": 34.92,
+"ph": null
+},
+{
+"w": "e",
+"s": 34.92,
+"e": 35.03,
+"ph": null
+},
+{
+"w": "eletroterapia.",
+"s": 35.03,
+"e": 36.11,
+"ph": null
+},
+{
+"w": "Não",
+"s": 36.26,
+"e": 36.38,
+"ph": null
+},
+{
+"w": "é",
+"s": 36.38,
+"e": 36.51,
+"ph": null
+},
+{
+"w": "palestra",
+"s": 36.51,
+"e": 36.99,
+"ph": null
+},
+{
+"w": "distante,",
+"s": 36.99,
+"e": 37.31,
+"ph": null
+},
+{
+"w": "não",
+"s": 37.31,
+"e": 37.43,
+"ph": null
+},
+{
+"w": "é",
+"s": 37.43,
+"e": 37.55,
+"ph": null
+},
+{
+"w": "slide.",
+"s": 37.55,
+"e": 38.03,
+"ph": null
+},
+{
+"w": "É",
+"s": 38.23,
+"e": 38.37,
+"ph": null
+},
+{
+"w": "mão",
+"s": 38.37,
+"e": 38.77,
+"ph": null
+},
+{
+"w": "no",
+"s": 38.77,
+"e": 38.96,
+"ph": null
+},
+{
+"w": "ombro.",
+"s": 38.96,
+"e": 39.51,
+"ph": null
+},
+{
+"w": "É",
+"s": 39.67,
+"e": 39.77,
+"ph": null
+},
+{
+"w": "alívio",
+"s": 39.77,
+"e": 40.07,
+"ph": null
+},
+{
+"w": "real",
+"s": 40.07,
+"e": 40.34,
+"ph": null
+},
+{
+"w": "no",
+"s": 40.34,
+"e": 40.48,
+"ph": null
+},
+{
+"w": "meio",
+"s": 40.48,
+"e": 40.85,
+"ph": null
+},
+{
+"w": "de",
+"s": 40.85,
+"e": 40.99,
+"ph": null
+},
+{
+"w": "um",
+"s": 40.99,
+"e": 41.19,
+"ph": null
+},
+{
+"w": "dia",
+"s": 41.19,
+"e": 41.42,
+"ph": null
+},
+{
+"w": "pesado.",
+"s": 41.42,
+"e": 42.18,
+"ph": null
+},
+{
+"w": "Procure",
+"s": 42.69,
+"e": 43.04,
+"ph": null
+},
+{
+"w": "a",
+"s": 43.04,
+"e": 43.19,
+"ph": null
+},
+{
+"w": "equipe",
+"s": 43.19,
+"e": 43.56,
+"ph": null
+},
+{
+"w": "de",
+"s": 43.56,
+"e": 43.73,
+"ph": null
+},
+{
+"w": "TST",
+"s": 43.73,
+"e": 44.18,
+"ph": null
+},
+{
+"w": "e",
+"s": 44.18,
+"e": 44.26,
+"ph": null
+},
+{
+"w": "garanta",
+"s": 44.26,
+"e": 44.56,
+"ph": null
+},
+{
+"w": "o",
+"s": 44.56,
+"e": 44.65,
+"ph": null
+},
+{
+"w": "seu",
+"s": 44.65,
+"e": 44.79,
+"ph": null
+},
+{
+"w": "horário.",
+"s": 44.79,
+"e": 45.2,
+"ph": null
+},
+{
+"w": "SIPAT",
+"s": 45.37,
+"e": 45.74,
+"ph": null
+},
+{
+"w": "2026,",
+"s": 45.74,
+"e": 46.52,
+"ph": null
+},
+{
+"w": "de",
+"s": 46.52,
+"e": 46.8,
+"ph": null
+},
+{
+"w": "24",
+"s": 46.8,
+"e": 47.39,
+"ph": null
+},
+{
+"w": "a",
+"s": 47.39,
+"e": 47.47,
+"ph": null
+},
+{
+"w": "27",
+"s": 47.47,
+"e": 47.99,
+"ph": null
+},
+{
+"w": "de",
+"s": 47.99,
+"e": 48.13,
+"ph": null
+},
+{
+"w": "novembro,",
+"s": 48.13,
+"e": 48.53,
+"ph": null
+},
+{
+"w": "na",
+"s": 48.53,
+"e": 48.64,
+"ph": null
+},
+{
+"w": "Shain",
+"s": 48.64,
+"e": 48.96,
+"ph": null
+},
+{
+"w": "Trade.",
+"s": 48.96,
+"e": 49.4,
+"ph": null
+},
+{
+"w": "Sua",
+"s": 49.6,
+"e": 49.79,
+"ph": null
+},
+{
+"w": "segurança",
+"s": 49.79,
+"e": 50.29,
+"ph": null
+},
+{
+"w": "começa",
+"s": 50.29,
+"e": 50.78,
+"ph": null
+},
+{
+"w": "por",
+"s": 50.78,
+"e": 51.11,
+"ph": null
+},
+{
+"w": "você",
+"s": 51.11,
+"e": 51.46,
+"ph": null
+},
+{
+"w": "e",
+"s": 51.47,
+"e": 51.7,
+"ph": null
+},
+{
+"w": "a",
+"s": 51.7,
+"e": 51.81,
+"ph": null
+},
+{
+"w": "sua",
+"s": 51.81,
+"e": 52.1,
+"ph": null
+},
+{
+"w": "saúde",
+"s": 52.1,
+"e": 52.47,
+"ph": null
+},
+{
+"w": "também.",
+"s": 52.47,
+"e": 53.0,
+"ph": null
+},
+{
+"w": "Participe!",
+"s": 53.22,
+"e": 54.43,
+"ph": null
+}
+]
+}
